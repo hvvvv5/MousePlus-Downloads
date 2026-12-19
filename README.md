@@ -1,19 +1,23 @@
 # Mouse Plus
 
-Use your Android phone as a Wi-Fi mouse, keyboard and clipboard for Windows.
-
-## Android
-
-Android distribution is reserved for Google Play. The Play Store listing is not yet available.
+Turn your Android phone into a wireless mouse and keyboard for Windows.
 
 ## Windows
 
-The Windows installer will be distributed here when ready.
+**[Windows downloads](https://github.com/hvvvv5/MousePlus-Downloads/releases)**
 
-[Windows releases](https://github.com/hvvvv5/MousePlus-Downloads/releases)
+The Windows installer (`MousePlus-Setup.exe`) will be available here after final testing.
 
-## العربية
+## Connect
 
-تطبيق الهاتف مخصص لمتجر Google Play فقط. مثبت Windows سيُنشر هنا عند جاهزيته.
+1. Install Mouse Plus on Windows.
+2. Connect your phone and PC to the same trusted private network.
+3. Open Mouse Plus on your PC and copy the pairing link into the Android app.
 
-Use trusted private Wi-Fi only. Never share pairing links. Local traffic is unencrypted.
+Keep your pairing link private.
+
+## Android
+
+Android distribution is planned through Google Play only.
+
+This repository is for distribution, not application source code.
